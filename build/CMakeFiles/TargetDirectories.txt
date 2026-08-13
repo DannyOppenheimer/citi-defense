@@ -1,0 +1,4 @@
+/home/oppen/MacPlugDevelopment/citi-defense/build/CMakeFiles/CitiDefense.dir
+/home/oppen/MacPlugDevelopment/citi-defense/build/CMakeFiles/CitiDefense_APPL.dir
+/home/oppen/MacPlugDevelopment/citi-defense/build/CMakeFiles/edit_cache.dir
+/home/oppen/MacPlugDevelopment/citi-defense/build/CMakeFiles/rebuild_cache.dir

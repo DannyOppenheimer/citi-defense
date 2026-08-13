@@ -1,0 +1,1 @@
+/home/oppen/Retro68-build/toolchain/bin/m68k-apple-macos-gcc -Wl,-gc-sections CMakeFiles/CitiDefense.dir/src/main.c.obj CMakeFiles/CitiDefense.dir/src/level1.c.obj -o CitiDefense.code.bin 
